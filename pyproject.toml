@@ -1,0 +1,27 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "noema-archive"
+version = "1.0.0"
+description = "NOEMA — archiviazione semantica universale (.nma) per video, audio, immagini e documenti"
+readme = "README.md"
+requires-python = ">=3.10"
+license = {text = "MIT"}
+dependencies = []
+
+[project.optional-dependencies]
+full = ["Pillow>=10", "pypdf>=4", "pypdfium2>=4", "python-docx>=1.1"]
+transcription = ["faster-whisper>=1.0"]
+window = ["pywebview>=5"]
+dev = ["pytest", "fpdf2"]
+
+[project.scripts]
+noema = "noema.cli:main"
+
+[tool.setuptools.packages.find]
+include = ["noema*"]
+
+[tool.setuptools.package-data]
+noema = ["desktop/static/*", "skill/noema-archivist/*.md", "skill/noema-archivist/references/*.md"]

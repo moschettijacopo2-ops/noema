@@ -1,0 +1,23 @@
+{
+  "noema_enrichment": "1.0",
+  "by": {"agent": "Claude", "model": "claude-opus-5-5", "skill": "noema-archivist/1.0"},
+  "title": "«Ask not what your country can do for you» — citazione su tre immagini",
+  "language": "en",
+  "summary_short": "Video di 11 secondi in cui la celebre frase del discorso inaugurale di J. F. Kennedy (1961) accompagna tre immagini fisse: un'astronauta, una tazza di caffè e un gatto.",
+  "summary_long": "Montaggio di tre scene fisse di circa 3,7 secondi ciascuna in 1280×720 con bande nere laterali. La traccia audio contiene la frase «And so my fellow Americans, ask not what your country can do for you, ask what you can do for your country», presente anche come sottotitoli incorporati in inglese. Le immagini non sono collegate al contenuto del discorso: è un video dimostrativo.",
+  "description": "Tre inquadrature statiche, senza movimento di camera né transizioni: 1) ritratto di un'astronauta in tuta arancione davanti alla bandiera USA e a un modellino dello Space Shuttle; 2) tazza di caffè espresso su piattino rosso, vista dall'alto, su tavolo di legno; 3) primo piano del muso di un gatto tigrato con occhi verdi.",
+  "keywords": ["John F. Kennedy", "discorso inaugurale", "ask not what your country can do for you", "astronauta", "caffè", "gatto"],
+  "topics": ["discorsi storici", "video dimostrativo"],
+  "entities": [{"text": "John F. Kennedy", "type": "person"}, {"text": "Stati Uniti", "type": "place"}, {"text": "1961", "type": "date"}],
+  "facts": [
+    {"text": "La frase pronunciata è: «ask not what your country can do for you, ask what you can do for your country».", "segment": "t:4.0"},
+    {"text": "Il video è composto da tre immagini fisse di circa 3,7 secondi ciascuna.", "segment": "scene1"}
+  ],
+  "segments": [
+    {"match": {"index": 0}, "description": "Ritratto di un'astronauta sorridente in tuta arancione, bandiera USA a sinistra e modellino dello Space Shuttle a destra."},
+    {"match": {"index": 1}, "description": "Tazza di caffè espresso su piattino rosso con cucchiaino, su un tavolo di legno, vista dall'alto."},
+    {"match": {"index": 2}, "description": "Primo piano di un gatto tigrato con occhi verdi che guarda in camera."}
+  ],
+  "notes": "Attribuzione della voce a Kennedy basata sul testo noto della citazione e sul nome del file, non sull'ascolto.",
+  "confidence": 0.85
+}

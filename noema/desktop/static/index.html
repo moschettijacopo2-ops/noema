@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="it">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="noema-token" content="__TOKEN__">
+<title>NOEMA — Archivi semantici</title>
+<link rel="stylesheet" href="/static/app.css">
+</head>
+<body>
+<header class="topbar">
+  <div class="brand"><span class="logo" aria-hidden="true">◈</span> NOEMA <small>__VERSION__</small></div>
+  <div class="search">
+    <input id="q" type="search" placeholder="Cerca in tutti gli archivi: parole, persone, luoghi, frasi…" autocomplete="off" aria-label="Cerca negli archivi">
+  </div>
+  <button id="btn-new" class="primary">＋ Nuovo archivio</button>
+</header>
+
+<div class="layout">
+  <aside class="sidebar">
+    <section>
+      <h3>Libreria</h3>
+      <div class="folder"><input id="folder" aria-label="Cartella della libreria"><button id="btn-folder" title="Apri cartella">Apri</button></div>
+      <div id="stats" class="stats"></div>
+    </section>
+    <section>
+      <h3>Tipo</h3>
+      <div id="f-kind" class="filters"></div>
+    </section>
+    <section>
+      <h3>Livello</h3>
+      <div id="f-level" class="filters"></div>
+    </section>
+    <section>
+      <h3>Attività</h3>
+      <div id="jobs" class="jobs"><p class="muted">Nessuna attività.</p></div>
+    </section>
+  </aside>
+
+  <main id="main">
+    <div id="view-grid">
+      <div class="grid-head"><h2 id="grid-title">Tutti gli archivi</h2><span id="grid-count" class="muted"></span></div>
+      <div id="grid" class="grid"></div>
+    </div>
+    <div id="view-search" hidden>
+      <div class="grid-head"><h2>Risultati</h2><button id="btn-clear" class="ghost">Chiudi ricerca</button></div>
+      <div id="results"></div>
+    </div>
+    <div id="view-detail" hidden></div>
+  </main>
+</div>
+
+<dialog id="dlg-new">
+  <form method="dialog" class="dlg">
+    <h2>Nuovo archivio semantico</h2>
+    <div id="drop" class="drop" tabindex="0">
+      <p><strong>Trascina qui file</strong> (video, audio, immagini, documenti) oppure <label class="link">sfoglia<input id="file" type="file" multiple hidden></label></p>
+      <p class="muted" id="drop-list">Nessun file selezionato.</p>
+    </div>
+    <details class="path-alt"><summary>…oppure indica un percorso locale (file o cartella)</summary>
+      <input id="path" placeholder="/percorso/del/file-o-cartella">
+    </details>
+    <h3>Livello di conservazione</h3>
+    <div id="levels" class="levels"></div>
+    <div id="level-loss" class="loss-preview"></div>
+    <div class="dlg-actions">
+      <button value="cancel" class="ghost">Annulla</button>
+      <button id="btn-create" value="default" class="primary">Crea archivio</button>
+    </div>
+  </form>
+</dialog>
+
+<div id="toast" role="status" aria-live="polite"></div>
+<script src="/static/app.js"></script>
+</body>
+</html>

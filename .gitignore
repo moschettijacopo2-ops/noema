@@ -1,0 +1,7 @@
+__pycache__/
+*.egg-info/
+.noema-library.json
+*.nma.tmp
+.pytest_cache/
+build/
+dist/

@@ -1,0 +1,19 @@
+{
+  "noema_enrichment": "1.0",
+  "by": {"agent": "Claude", "model": "claude-opus-5-5", "skill": "noema-archivist/1.0"},
+  "title": "Ritratto ufficiale di un'astronauta in tuta arancione",
+  "language": "it",
+  "summary_short": "Ritratto in studio di un'astronauta sorridente in tuta di lancio arancione, con la bandiera degli Stati Uniti e un modellino dello Space Shuttle sullo sfondo.",
+  "summary_long": "Fotografia ritratto a mezzo busto, in formato quadrato, di una donna astronauta con capelli corti castano chiaro che sorride verso l'obiettivo. Indossa una tuta di lancio e rientro arancione con anello del casco al collo, una toppa circolare di missione sul petto e una targhetta con il nome. In basso a destra è appoggiato un casco nero lucido. A sinistra si vede una bandiera a stelle e strisce, a destra un modellino dello Space Shuttle con serbatoio esterno e razzi ausiliari, su fondo grigio sfumato da studio fotografico.",
+  "description": "Ritratto ufficiale in stile agenzia spaziale: soggetto centrato, illuminazione morbida da studio, sfondo neutro grigio-azzurro. Elementi riconoscibili: tuta arancione con anello metallico del casco, toppa di missione circolare blu con scritte, targhetta nominativa blu, casco nero in primo piano a destra, bandiera USA a sinistra, modellino dello Space Shuttle a destra.",
+  "keywords": ["astronauta", "ritratto ufficiale", "tuta di lancio arancione", "Space Shuttle", "bandiera degli Stati Uniti", "casco spaziale", "toppa di missione"],
+  "topics": ["esplorazione spaziale", "ritratto fotografico"],
+  "entities": [{"text": "Stati Uniti", "type": "place"}, {"text": "Space Shuttle", "type": "product"}],
+  "facts": [
+    {"text": "Il soggetto indossa una tuta di lancio arancione con toppa di missione circolare."},
+    {"text": "Sullo sfondo compaiono una bandiera statunitense e un modellino dello Space Shuttle."}
+  ],
+  "visual": {"setting": "studio fotografico con fondale grigio sfumato", "people": "una donna adulta sorridente, capelli corti", "objects": ["tuta arancione", "casco nero", "bandiera USA", "modellino Space Shuttle", "toppa di missione"], "style": "ritratto ufficiale, luce morbida frontale", "text": "scritte sulla toppa e sulla targhetta, piccole e solo parzialmente leggibili"},
+  "notes": "Non identifico la persona: le scritte su targhetta e toppa sono troppo piccole per una lettura affidabile.",
+  "confidence": 0.9
+}
