@@ -18,10 +18,25 @@ Ogni archivio dichiara **esplicitamente cosa non si può più recuperare**.
 
 ## Installazione
 
+Da GitHub, in qualunque macchina o sessione cloud (sostituire `UTENTE/REPO`):
+
+```bash
+pip install "noema-archive[full] @ git+https://github.com/UTENTE/REPO"
+noema doctor                      # verifica gli strumenti opzionali
+noema install-skill               # installa la skill per l'assistente
+```
+
+Da una copia locale del repository:
+
 ```bash
 pip install -e ".[full]"          # Python ≥ 3.10; Pillow, pypdf, pypdfium2, python-docx
-noema doctor                      # verifica gli strumenti opzionali
 ```
+
+### Usare gli archivi in un'altra sessione dell'assistente
+
+1. Installa NOEMA come sopra (la skill da sola non basta: usa il programma `noema`).
+2. Rendi disponibile il file `.nma` (caricalo nella sessione o tienilo nel repository).
+3. Chiedi all'assistente, ad esempio: *«cosa c'è in archivi/foto.jpg.nma?»*.
 
 Strumenti opzionali (la loro assenza diventa una **perdita dichiarata**, non un errore):
 
